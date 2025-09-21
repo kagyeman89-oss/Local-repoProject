@@ -1,0 +1,5 @@
+Hello, Git GitHub!
+git init
+git add hello.txt
+git commit -m "Add hello .txt with greeting"
+git remote add origin <https://github.com/kagyeman89-oss/Local-repoProject.git>
